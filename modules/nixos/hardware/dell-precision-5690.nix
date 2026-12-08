@@ -58,12 +58,6 @@
 
       catppuccin.plymouth.enable = config.boot.plymouth.enable;
 
-      # Bluetooth
-      hardware.bluetooth = {
-        enable = true;
-        settings.General.Enable = "Source,Sink,Media,Socket";
-      };
-
       hardware.nvidia = {
         prime = {
           nvidiaBusId = "PCI:1:0:0";
