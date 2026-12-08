@@ -46,7 +46,6 @@
       flake.flakeModules.default = (inputs.import-tree ./modules);
       # Don't export the default overlay in the flakeModules.default
       flake.overlays.default = inputs.nixpkgs.lib.composeManyExtensions [
-        inputs.self.overlays.mudita
         inputs.self.overlays.fixes
       ];
 
