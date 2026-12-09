@@ -7,8 +7,6 @@
       ...
     }:
     {
-      # Enable the Catppuccin theme
-      catppuccin.kitty.enable = config.programs.kitty.enable;
 
       programs = {
         kitty = {

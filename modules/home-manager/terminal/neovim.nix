@@ -2,7 +2,8 @@
   flake.modules.homeManager.base =
     { pkgs, config, ... }:
     {
-      # catppuccin.nvim.enable = config.programs.neovim.enable;
+      # Opted out of catppuccin theming for neovim (autoEnable would turn it on)
+      catppuccin.nvim.enable = false;
 
       programs.neovim = {
         enable = true;

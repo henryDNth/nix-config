@@ -5,7 +5,6 @@
       ...
     }:
     {
-      catppuccin.zed.enable = config.programs.zed-editor.enable;
       programs = {
         zed-editor = {
           enable = true;

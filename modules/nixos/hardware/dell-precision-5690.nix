@@ -56,8 +56,6 @@
         kernelPackages = pkgs.linuxPackages;
       };
 
-      catppuccin.plymouth.enable = config.boot.plymouth.enable;
-
       hardware.nvidia = {
         prime = {
           nvidiaBusId = "PCI:1:0:0";

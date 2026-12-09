@@ -49,8 +49,6 @@
         extraModulePackages = [ ];
       };
 
-      catppuccin.plymouth.enable = config.boot.plymouth.enable;
-
       # CPU
       hardware.cpu.amd.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
       hardware.enableRedistributableFirmware = true;

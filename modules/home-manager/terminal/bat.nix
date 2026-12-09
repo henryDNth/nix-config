@@ -15,7 +15,6 @@
       };
     in
     {
-      catppuccin.bat.enable = config.programs.bat.enable;
 
       home = {
         sessionVariables = lib.mkIf config.programs.bat.enable {

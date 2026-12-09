@@ -21,5 +21,12 @@
         ++ lib.optionals (params.de.type == "cosmic") [ cosmic ]
         ++ lib.optionals (params.de.type == "gnome") [ gnome ]
         ++ lib.optionals (params.gaming.enable) [ gaming ];
+
+      # See modules/home-manager/catppuccin.nix: theme every supported port
+      # (e.g. plymouth) automatically.
+      catppuccin = {
+        enable = true;
+        autoEnable = true;
+      };
     };
 }

@@ -5,7 +5,6 @@
       ...
     }:
     {
-      catppuccin.fzf.enable = config.programs.fzf.enable;
 
       programs = {
         fzf = {

@@ -6,7 +6,6 @@
       ...
     }:
     {
-      catppuccin.starship.enable = config.programs.starship.enable;
 
       programs = {
         starship = {

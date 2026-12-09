@@ -13,7 +13,6 @@
       };
     in
     {
-      catppuccin.bottom.enable = config.programs.bottom.enable;
 
       programs = {
         bottom = {

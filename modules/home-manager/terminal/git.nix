@@ -6,11 +6,6 @@
       ...
     }:
     {
-      catppuccin = {
-        delta.enable = config.programs.delta.enable;
-        gitui.enable = config.programs.gitui.enable;
-      };
-
       programs = {
         git = {
           enable = true;
