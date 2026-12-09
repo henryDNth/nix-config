@@ -42,8 +42,6 @@
             "sd_mod"
           ];
           kernelModules = [ ];
-          verbose = false;
-          systemd.enable = true;
         };
 
         kernelModules = [ "amdgpu" ];

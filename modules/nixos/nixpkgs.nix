@@ -24,9 +24,10 @@
               emptyOverlay = final: prev: { };
             in
             [
-              inputs.self.overlays.default
               # Don't want to have to add this input to downstream work config
               (if inputs ? curseforge then inputs.curseforge.overlays.default else emptyOverlay)
+              # Must come after the curseforge overlay above, which it re-pins
+              (if inputs ? curseforge then inputs.self.overlays.curseforge-pin else emptyOverlay)
             ];
           config = {
             allowUnfree = true;
