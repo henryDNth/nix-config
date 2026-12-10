@@ -48,8 +48,6 @@
             "usb_storage"
             "sd_mod"
           ];
-          verbose = false;
-          systemd.enable = true;
         };
 
         kernelModules = [ "kvm-intel" ];
