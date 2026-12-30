@@ -83,12 +83,14 @@ let
 
         gaming = {
           enable = mkEnableOption "enables gaming related applications and services";
-          default = false;
         };
 
         extras = {
           enable = mkEnableOption "enables extra miscelleans packages and utilities";
-          default = false;
+        };
+
+        personal = {
+          enable = mkEnableOption "enables personal (non-work) applications and settings";
         };
 
         module = mkOption {

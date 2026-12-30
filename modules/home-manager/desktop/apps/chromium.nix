@@ -3,13 +3,18 @@
     programs.chromium = {
       enable = true;
       extensions = [
-        { id = "ghmbeldphafepmbegfdlkpapadhbakde"; } # ProtonPass
         { id = "cjpalhdlnbpafiamejdnhcphjbkeiagm"; } # uBlock Origin
-        { id = "mdjildafknihdffpkfmmpnpoiajfjnjd"; } # Consent-O-Matic
-        { id = "mnjggcdmjocbbbhaepdhchncahnbgone"; } # SponsorBlock for YouTube
-        { id = "gebbhagfogifgggkldgodflihgfeippi"; } # Return YouTube Dislike
-        { id = "glnpjglilkicbckjpbgcfkogebgllemb"; } # Okta
+        { id = "eimadpbcbfnmbkopoojfekhnkhdbieeh"; } # Dark Reader
       ];
     };
+  };
+
+  flake.modules.homeManager.personal = {
+    programs.chromium.extensions = [
+      { id = "ghmbeldphafepmbegfdlkpapadhbakde"; } # ProtonPass
+      { id = "mdjildafknihdffpkfmmpnpoiajfjnjd"; } # Consent-O-Matic
+      { id = "mnjggcdmjocbbbhaepdhchncahnbgone"; } # SponsorBlock for YouTube
+      { id = "gebbhagfogifgggkldgodflihgfeippi"; } # Return YouTube Dislike
+    ];
   };
 }
