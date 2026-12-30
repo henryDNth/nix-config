@@ -3,7 +3,7 @@
     programs.chromium = {
       enable = true;
       extensions = [
-        { id = "cjpalhdlnbpafiamejdnhcphjbkeiagm"; } # uBlock Origin
+        { id = "ddkjiahejlhfcafbddmgiahcphecmpfh"; } # uBlock Origin lite
         { id = "eimadpbcbfnmbkopoojfekhnkhdbieeh"; } # Dark Reader
       ];
     };
